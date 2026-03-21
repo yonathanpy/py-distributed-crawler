@@ -1,7 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000033,100:001155&height=180&section=header&text=PY-DISTRIBUTED-CRAWLER🌐Distributed+Crawler&fontSize=60&fontColor=00ddff&desc=Witwizard&descSize=18&descColor=cccccc" />
+  <img src="https://img.icons8.com/ios-filled/500/000000/web-crawler.png" width="200" alt="ORION-CRAWL-ENGINE Crawler Icon"/>
 </p>
 
+# ORION‑CRAWL‑ENGINE
 
 # py-distributed-crawler
 
