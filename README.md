@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.icons8.com/ios-filled/500/000000/web-crawler.png" width="200" alt="ORION-CRAWL-ENGINE Crawler Icon"/>
+  <img src="https://img.icons8.com/ios-filled/500/000000/distributed-network.png" width="200" alt="PY-DISTRIBUTED-CRAWLER Distributed Network Icon"/>
 </p>
 
 # ORION‑CRAWL‑ENGINE
