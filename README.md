@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="https://img.icons8.com/ios-filled/500/000000/distributed-network.png" width="200" alt="PY-DISTRIBUTED-CRAWLER Distributed Network Icon"/>
+  <img src="https://img.icons8.com/ios-filled/256/000000/cloud-network.png" width="200" alt="PY‑DISTRIBUTED‑CRAWLER Network Icon"/>
 </p>
 
-# ORION‑CRAWL‑ENGINE
-
-# py-distributed-crawler
+# PY‑DISTRIBUTED‑CRAWLER
 
 A distributed web crawling framework implemented in Python.
 
