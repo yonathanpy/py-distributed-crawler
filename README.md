@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://img.icons8.com/ios-filled/256/000000/cloud-network.png" width="200" alt="PY‑DISTRIBUTED‑CRAWLER Network Icon"/>
+  <img src="https://img.icons8.com/fluency/512/distributed-network.png" width="200" alt="PY-DISTRIBUTED-CRAWLER" />
 </p>
+
+# PY‑DISTRIBUTED‑CRAWLER
 
 # PY‑DISTRIBUTED‑CRAWLER
 
